@@ -1,4 +1,4 @@
-# animated-tutor
+# Animated-Tutor
 
 An agent skill that turns a subject into a researched, evidence-based, narrated, self-running **animated explainer in one offline HTML file**, in the spirit of 3Blue1Brown and Branch Education.
 
